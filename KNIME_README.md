@@ -5,7 +5,7 @@
 3. Download `zone_pair_min_miles.csv` from this repository.
 4. Import `uber_2025_cleaning_and_sampling.knwf` into KNIME.
 5. Set these paths:
-   - **List Files/Folders:** the folder from step 1
+   - **List Files/Folders:** the folder from step 2
    - **CSV Reader:** `zone_pair_min_miles.csv`
    - **Parquet Writer** on the upper output of Loop End: where to save `uber_2025_clean_sample_1pct.parquet`
    - **Parquet Writer** on the lower output of Loop End: where to save `uber_2025_clean.parquet`
